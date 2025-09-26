@@ -1,0 +1,313 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  color: #1c1c1c;
+  line-height: 1.6;
+  background: #fff;
+}
+
+/* Colors */
+:root {
+  --green-dark: #18392B;
+  --green-light: #1f5135;
+  --cream: #f8f5ef;
+  --yellow: #f5b800;
+  --white: #ffffff;
+}
+
+/* Header */
+.header {
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header img {
+  max-width: 140px;
+}
+
+.header .login p {
+  margin: 0;
+  font-weight: 500;
+}
+
+.header .login button {
+  background: var(--green-light);
+  color: var(--white);
+  border: none;
+  padding: 8px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.header .login button:hover {
+  background: var(--yellow);
+  color: var(--green-dark);
+}
+
+/* Hero Section */
+.fr-section {
+  background: var(--green-dark);
+  color: var(--white);
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.head h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.head p {
+  font-size: 1.1rem;
+  margin-top: 15px;
+}
+
+/* Section Global */
+section {
+  padding: 80px 20px;
+}
+
+.img-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.img-text img {
+  max-width: 500px;
+  width: 100%;
+  height: auto;
+}
+
+/* Partners */
+.companies {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.companies img {
+  max-height: 50px;
+  margin: 10px 20px;
+  filter: grayscale(100%);
+  transition: 0.3s;
+}
+
+.companies img:hover {
+  filter: grayscale(0%);
+}
+
+/* Production Section */
+.production {
+  background: #123f34;
+  color: #fff;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.production-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.production-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.production .item {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 12px;
+  transition: transform 0.3s;
+}
+
+.production .item:hover {
+  transform: translateY(-5px);
+}
+
+.production img {
+  max-width: 80px;
+  margin-bottom: 15px;
+}
+
+.production h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+/* Easy Steps */
+.easy-steps {
+  background: var(--cream);
+  text-align: center;
+  padding: 80px 20px;
+  color: #123f34;
+}
+
+.easy-steps h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.easy-steps p {
+  font-size: 1rem;
+  margin-bottom: 40px;
+}
+
+.steps {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.step {
+  max-width: 220px;
+}
+
+.step img {
+  max-width: 100px;
+  height: auto;
+}
+
+.step h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  margin-top: 10px;
+  color: #123f34;
+}
+
+.arrow {
+  font-size: 2rem;
+  color: #c27b67; 
+}
+
+/* Pricing Circle */
+.price {
+  border: 3px solid #cf9d8f;
+  border-radius: 50%;
+  padding: 30px;
+  display: inline-block;
+  margin-top: 20px;
+}
+
+.price h3 {
+  font-size: 1.5rem;
+  color: #123f34;
+}
+
+/* Buttons */
+.cta-btn {
+  background: #007a3d;
+  color: #fff;
+  border: none;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background: #005f2e;
+}
+
+/* Discovery Section */
+.discovery-section {
+  background: #134c3e;
+  color: #fff;
+  position: relative;
+  text-align: center;
+  padding: 80px 20px;
+  overflow: hidden;
+}
+
+.discovery-titles h1 {
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.discovery-titles p {
+  font-size: 1.1rem;
+  margin-top: 15px;
+  margin-bottom: 30px;
+}
+
+.discovery-btn {
+  background: #4CAF50;
+  border: none;
+  padding: 12px 28px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.discovery-btn:hover {
+  background: #45a049;
+}
+
+.discovery-section img {
+  position: absolute;
+  max-width: 200px;
+  height: auto;
+}
+
+.discovery-section img:first-child {
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.discovery-section .end-img {
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 30px 20px;
+  background: var(--green-dark);
+  color: var(--white);
+}
+
+footer a {
+  color: var(--white);
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+footer a:hover {
+  color: var(--yellow);
+}
+
+
